@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOGZiOGQ4Ii8+PHN0b3Agb2Zmc2V0PSIwLjQ1IiBzdG9wLWNvbG9yPSIjZjNjMjdhIi8+PHN0b3Agb2Zmc2V0PSIwLjYiIHN0b3AtY29sb3I9IiNlMDg2MmYiLz48c3RvcCBvZmZzZXQ9IjAuNjEiIHN0b3AtY29sb3I9IiM2ZjhmNWYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyZjQ1MzgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjZykiLz48L3N2Zz4K);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #2b2b2b;
+}
+
+header {
+  background-color: #2f4538;
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border-bottom: 4px solid #e0862f;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+.header-text h1 {
+  margin: 0;
+}
+
+.header-text p {
+  margin: 5px 0 0 0;
+}
+
+nav {
+  background-color: #4d6b4f;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+section {
+  background-color: #fffaf0;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 2px solid #4d6b4f;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #2f4538;
+}
+
+h3 {
+  color: #4d6b4f;
+}
+
+.home-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border: 3px solid #4d6b4f;
+}
+
+img {
+  width: 100%;
+  border: 3px solid #4d6b4f;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.photos img {
+  height: 150px;
+  object-fit: cover;
+}
+
+.photos img:hover {
+  opacity: 0.7;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  text-align: center;
+}
+
+form {
+  width: 400px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  padding: 6px;
+  border: 2px solid #4d6b4f;
+}
+
+button {
+  background-color: #4d6b4f;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2f4538;
+}
+
+footer {
+  background-color: #2f4538;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-top: 4px solid #e0862f;
+}
+</style>
+</head>
+<title>My Favorite Place</title>
+<body>
+
+  <header>
+    <img src="https://www.tagaytay.gov.ph/images/new-seal.png" class="logo">
+    <div class="header-text">
+      <h1>Tagaytay</h1>
+      <p>A beautiful city in Cavite, Philippines</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="home">
+      <h2>Home</h2>
+      <p>Welcome to a website about Tagaytay, a beautiful city in Cavite, Philippines. Home of the famous Taal Volcano and stunning natural landscapes. Where the breeze is always cool and the views are breathtaking.</p>
+      <a><img class="home-image" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/1c/54/ff/caption.jpg?w=1200&h=-1&s=1"></a>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+
+      <h3>Location</h3>
+      <p>Tagaytay is located in the province of Cavite, Philippines. It sits on a ridge overlooking Taal Lake and Volcano. Because of its high elevation, it has cooler weather compared to many nearby cities.</p>
+
+      <h3>History</h3>
+      <p>Tagaytay became well-known because of its beautiful view of Taal Volcano. Over the years, it has developed into a popular tourist destination. Taal Volcano has erupted several times, with a major eruption occurring in January 2020.</p>
+
+      <h3>Why I like it</h3>
+      <p>I like Tagaytay because it is peaceful, relaxing, and has refreshing weather. I also enjoy the delicious food, beautiful views, and the opportunity to spend quality time with my family and friends. And Also, Tagaytay is one of the tourist spots that is close to where I live, so it's very accessible.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p>Beautiful photos of Tagaytay.</p>
+      <div class="photos">
+        <figure>
+          <a><img src="https://i.redd.it/8l7z3t979ea81.jpg"></a>
+          <figcaption>Sunrise</figcaption>
+        </figure>
+        <figure>
+          <a><img src="https://cdn.getyourguide.com/image/format=auto%2Cfit=cover%2Cgravity=auto%2Cquality=60%2Cwidth=270%2Cheight=180%2Cdpr=2/tour_img/1dd36805fc9f2ac049fe9d984aff9818ff35497902b8373ba21b27e4c63b23b5.png"></a>
+          <figcaption>Taal Lake</figcaption>
+        </figure>
+        <figure>
+          <a><img src="https://i.pinimg.com/736x/bb/72/54/bb7254dc63dbeb722f468f8f47d6a90e.jpg"></a>
+          <figcaption>Foggy road</figcaption>
+        </figure>
+        <figure>
+          <a><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/62/a5/4e/siglo-modern-filipino.jpg"></a>
+          <figcaption>Food</figcaption>
+        </figure>
+        <figure>
+          <a><img src="https://sonyasgarden.com/wp-content/uploads/2025/03/bnb-pathway.jpg"></a>
+          <figcaption>Garden</figcaption>
+        </figure>
+        <figure>
+          <a><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wya7qePDULW1y1EgApRrEpyKCuoRVHT1rupq-3uqYcc_d3T0JnYmH0AG&s=10"></a>
+          <figcaption>Sunset</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Your Name</p>
+    <p>CCS114 - Your Section</p>
+    <p>&copy; 2026 All rights reserved</p>
+  </footer>
+
+</body>
+</html>
